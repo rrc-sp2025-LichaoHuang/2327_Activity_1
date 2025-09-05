@@ -31,22 +31,26 @@ def main():
     # 3. Code a statement which creates an instance of the LibraryItem class with one or more invalid inputs.
     # Use your own unique valid values for the inputs to the class.
     """
-    
+    input a invalid Genre, raise an ValueError
     """
     try:
-        Million_Pound_invalid_Genre = libraryItem("The Million Pound Bank Note", "Mark Twain","aaa")
+        Million_Pound_invalid_Genre = libraryItem("The Million Pound Bank Note",
+                                                   "Mark Twain","aaa")
     except ValueError as e:
         print(e)
     """
-    
+    input empty Title, raise an ValueError
     """
     try:
         Million_Pound_invalid_Title = libraryItem("", "Mark Twain",Genre.FICTION)
     except ValueError as e:
         print(e)
-    
+    """
+    input empty Author, raise an ValueError
+    """
     try:
-        Million_Pound_invalid_Author = libraryItem("The Million Pound Bank Note", "",Genre.FICTION)
+        Million_Pound_invalid_Author = libraryItem("The Million Pound Bank Note", "",
+                                                   Genre.FICTION)
     except ValueError as e:
         print(e)
 
