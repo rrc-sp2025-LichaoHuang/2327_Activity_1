@@ -19,7 +19,10 @@ def main():
 
     # 1. Code a statement which creates an instance of the LibraryItem class with valid inputs.
     # Use your own unique valid values for the inputs to the class.
-    Million_Pound = libraryItem("The Million Pound Bank Note", "Mark Twain",Genre.FICTION)
+    
+    # The following code has been modified in part 2 to add two attributes.
+    Million_Pound = libraryItem("The Million Pound Bank Note", "Mark Twain", 
+                                Genre.FICTION, 123, True)
 
     # 2. Using the instance defined above, and the class Accessors, print 
     # each of the attributes of the LibraryItem instance.
@@ -30,11 +33,20 @@ def main():
 
     print(f"Genre:{Million_Pound.genre}") # Print Genre.
     
+    #Part 2
+    print(f"item_id:{Million_Pound.item_id}") # Print item_id.
+
+    print(f"borrowed statue:{Million_Pound.is_borrowed}") # Print is_borrowed.
+    
+    
 
     # 3. Code a statement which creates an instance of the LibraryItem class with one or more invalid inputs.
     # Use your own unique valid values for the inputs to the class.
 
     # Input a invalid Genre, raise an ValueError.
+    
+    # The following is the code for part 1.
+    """
     try:
         Million_Pound_invalid_Genre = libraryItem("The Million Pound Bank Note",
                                                    "Mark Twain","aaa")
@@ -53,7 +65,15 @@ def main():
                                                    Genre.FICTION)
     except ValueError as e:
         print(e)
+    """
 
+    # The following is the code for part 2.
+    # Input empty is_borrowed, raise an ValueError.
+    try:
+        Million_Pound_invalid_Genre = libraryItem("The Million Pound Bank Note",
+                                                   "Mark Twain",Genre.FICTION,123,"")
+    except ValueError as e:
+        print(e)
 
 if __name__ == "__main__":
     main()
