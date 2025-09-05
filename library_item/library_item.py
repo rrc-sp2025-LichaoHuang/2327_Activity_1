@@ -45,7 +45,7 @@ class libraryItem:
         else:
             raise ValueError("Invalid Genre.")
         # Initialize item id, raise ValueError when input is empty or not an int.
-        if len(item_id.strip()) is 0:
+        if len(str(item_id).strip()) is 0:
             raise ValueError("Item ID cannot be blank.")
         if isinstance(item_id,int):
             self.__item_id = item_id
