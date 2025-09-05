@@ -7,7 +7,7 @@ from library_item.library_item import libraryItem
 
 __author__ = "Lichao Huang"
 __version__ = "1.0.0"
-__credits__ = "Lichao Huang"
+__credits__ = "COMP-2327 (268395) Intermediate Software Development"
 
 def main():
     """Test the functionality of the methods encapsulated 
