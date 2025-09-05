@@ -41,21 +41,12 @@ class libraryItem:
     @property
     # Return the title of the book.
     def title(self) -> str:
-        """
-        
-        """
         return self.__title
     @property
     # Return the author's name
     def author(self) -> str:
-        """
-        
-        """
         return self.__author
     @property
     # Return th genre of the book.
     def genre(self) -> Genre:
-        """
-        
-        """
         return self.__genre

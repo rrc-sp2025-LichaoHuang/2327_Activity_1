@@ -2,12 +2,12 @@
 Description: A client program written to verify correctness of 
 the activity classes.
 """
+from genre.genre import Genre
+from library_item.library_item import libraryItem
+
 __author__ = "Lichao Huang"
 __version__ = "1.0.0"
 __credits__ = "Lichao Huang"
-
-from genre.genre import Genre
-from library_item.library_item import libraryItem
 
 def main():
     """Test the functionality of the methods encapsulated 
@@ -23,31 +23,31 @@ def main():
 
     # 2. Using the instance defined above, and the class Accessors, print 
     # each of the attributes of the LibraryItem instance.
-    print(f"Title:{Million_Pound.title}")
-    print(f"Author:{Million_Pound.author}")
-    print(f"Genre:{Million_Pound.genre}")
+    
+    print(f"Title:{Million_Pound.title}") # Print title.
+
+    print(f"Author:{Million_Pound.author}") # Print Author.
+
+    print(f"Genre:{Million_Pound.genre}") # Print Genre.
     
 
     # 3. Code a statement which creates an instance of the LibraryItem class with one or more invalid inputs.
     # Use your own unique valid values for the inputs to the class.
-    """
-    input a invalid Genre, raise an ValueError
-    """
+
+    # Input a invalid Genre, raise an ValueError.
     try:
         Million_Pound_invalid_Genre = libraryItem("The Million Pound Bank Note",
                                                    "Mark Twain","aaa")
     except ValueError as e:
         print(e)
-    """
-    input empty Title, raise an ValueError
-    """
+
+    # Input empty Title, raise an ValueError.
     try:
         Million_Pound_invalid_Title = libraryItem("", "Mark Twain",Genre.FICTION)
     except ValueError as e:
         print(e)
-    """
-    input empty Author, raise an ValueError
-    """
+
+    # Input empty Author, raise an ValueError.
     try:
         Million_Pound_invalid_Author = libraryItem("The Million Pound Bank Note", "",
                                                    Genre.FICTION)
